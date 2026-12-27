@@ -13,9 +13,8 @@
 
 
 <h1 align="center">
-<a href="https://blog-simpl.herokuapp.com/">
 <img src="https://github.com/Sabarinathan07/Simple-Blog/blob/master/screenshots/create-blog.png?raw=true"/>
-</h1></a>
+</h1>
 
 
 ### Homepage
@@ -37,7 +36,6 @@
 
 <h3 align="center">or</h3>
 
-View a live demo of this project on [Heroku](https://blog-simpl.herokuapp.com/)
 
 
 
